@@ -1,13 +1,12 @@
 
-
-for(var i = 0 ;i<10;i++){
-    setTimeout(()=> console.log(i),0);
+const user = {
+    name:"sakib",id:23
 }
 
-for(var i = 0 ;i<10;i++){
-    setTimeout(()=> console.log(i),0);
-}
+console.log(JSON.stringify(user)); //js --> json
 
-for(var i = 0 ;i<10;i++){
-    setTimeout(()=> console.log(i),0);
-}
+
+const data = '{"name":"Sakib","age":23}';
+
+console.log(JSON.parse(data)); //json --> js
+
