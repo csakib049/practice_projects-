@@ -1,12 +1,16 @@
+let num = [1,2,4,5,6];
 
-const user = {
-    name:"sakib",id:23
-}
-
-console.log(JSON.stringify(user)); //js --> json
+let evenNum= num.filter(val=>{
+    if(val%2==0)return val; 
+})
 
 
-const data = '{"name":"Sakib","age":23}';
+console.log(evenNum);
 
-console.log(JSON.parse(data)); //json --> js
 
+
+let num2=[1,2,3,4,5];
+
+let evennum2=num.filter(val=>{return val%2===0});
+
+console.log(evennum2);
