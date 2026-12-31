@@ -1,15 +1,20 @@
-class Student {
-    constructor(name){
-        this.name = name;
+class student{
+    constructor(name,id){
+        this.name=name;//instance variable
+        this.id=id;
     }
 
-    greet(){
-        console.log("Hello "+this.name);
+    calculate(){ //instance method
+        let a=23; // local variable 
+
+        console.log("Hi there my name is ",this.name);
+        console.log("Hi there my ID is ",this.id);
+        console.log("the local variable is :",a);
     }
 }
 
+// creating an object 
 
-const student = new Student("sakib")
+const s1 = new student("sakib",390);
 
-
-student.greet()
+s1.calculate();
